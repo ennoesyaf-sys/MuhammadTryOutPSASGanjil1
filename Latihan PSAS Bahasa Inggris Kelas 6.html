@@ -1,0 +1,392 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Latihan PSAS Bahasa Inggris Kelas 6</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: one centered column, one question at a time, passage card above the question card, numbered strip below. */
+:root{
+  --bg:#eef5f2; --card:#ffffff; --ink:#14302b; --muted:#56706a; --line:#cfe0da;
+  --accent:#0f766e; --accent-ink:#ffffff; --accent-soft:#d8efea;
+  --ok:#15803d; --ok-bg:#e1f5e7; --bad:#b42318; --bad-bg:#fde8e6;
+  --note:#fff4d6; --note-ink:#5c4308; --blank:#fde9a8;
+  --font-display:"Fredoka","Trebuchet MS",system-ui,sans-serif;
+  --font-body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d1b19; --card:#14282a; --ink:#e4f2ee; --muted:#9bb5ae; --line:#27403f;
+    --accent:#3cc2b3; --accent-ink:#06211e; --accent-soft:#16413e;
+    --ok:#6fdc8f; --ok-bg:#17381f; --bad:#ff9b8f; --bad-bg:#44201d;
+    --note:#3a3014; --note-ink:#f1dc9a; --blank:#6b5410;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d1b19; --card:#14282a; --ink:#e4f2ee; --muted:#9bb5ae; --line:#27403f;
+  --accent:#3cc2b3; --accent-ink:#06211e; --accent-soft:#16413e;
+  --ok:#6fdc8f; --ok-bg:#17381f; --bad:#ff9b8f; --bad-bg:#44201d;
+  --note:#3a3014; --note-ink:#f1dc9a; --blank:#6b5410;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{
+  background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.55;
+  padding-block:20px 40px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+.wrap{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h1,h2{font-family:var(--font-display);font-weight:600;margin:0;line-height:1.2;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.muted{color:var(--muted)}
+.btn{background:var(--accent);color:var(--accent-ink);border:0;border-radius:12px;padding:12px 20px;font-weight:800;font-size:1rem;min-height:48px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+
+/* start */
+.hero{display:flex;flex-direction:column;gap:10px}
+.hero h1{font-size:1.9rem}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 0;padding:0;list-style:none}
+.stats li{background:var(--accent-soft);color:var(--ink);border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:700}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:800;font-size:.9rem}
+.field input{border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:12px 14px;font:inherit;min-height:48px;width:100%}
+.pkgs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pkg{background:var(--card);border:2px solid var(--accent);color:var(--ink);border-radius:14px;padding:14px 12px;text-align:left;display:flex;flex-direction:column;gap:2px;min-height:76px}
+.pkg b{font-family:var(--font-display);font-size:1.25rem;color:var(--accent)}
+.pkg small{color:var(--muted);font-weight:600}
+.pkg:hover{background:var(--accent-soft)}
+.rules{margin:0;padding-left:1.2em;color:var(--muted);font-size:.92rem}
+
+/* quiz */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top .who{font-weight:800}
+.top .menu{background:transparent;border:0;color:var(--accent);font-weight:800;padding:8px 4px}
+.bar{height:10px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
+.meta{display:flex;justify-content:space-between;font-size:.88rem;font-weight:700;color:var(--muted)}
+.pass{background:var(--note);color:var(--note-ink);border-color:transparent}
+.pass .inst{font-weight:800;margin:0 0 8px;font-size:.92rem}
+.pass .ttl{font-family:var(--font-display);margin:0 0 6px;font-size:1.1rem}
+.pass .txt{margin:0;white-space:pre-line;text-indent:1.5em}
+.pass .txt.dlg{text-indent:0}
+.blank{border-radius:6px;padding:0 3px}
+.blank.on{background:var(--blank);font-weight:800;box-shadow:0 0 0 2px var(--blank)}
+.q{display:flex;flex-direction:column;gap:14px}
+.q .stem{font-weight:800;font-size:1.08rem;white-space:pre-line;margin:0}
+.opts{display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
+.opt{width:100%;text-align:left;display:flex;gap:12px;align-items:center;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:12px 14px;min-height:52px;font-weight:700}
+.opt .l{flex:none;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.opt .t{flex:1;min-width:0;overflow-wrap:anywhere}
+.opt:not(:disabled):hover{border-color:var(--accent)}
+.opt:disabled{cursor:default}
+.opt.right{background:var(--ok-bg);border-color:var(--ok);color:var(--ink)}
+.opt.right .l{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.opt.wrong .l{background:var(--bad);border-color:var(--bad);color:var(--bg)}
+.opt .m{flex:none;font-weight:800}
+.opt.right .m{color:var(--ok)} .opt.wrong .m{color:var(--bad)}
+.fb{border-radius:14px;padding:12px 14px;border:2px solid var(--line)}
+.fb.ok{background:var(--ok-bg);border-color:var(--ok)}
+.fb.no{background:var(--bad-bg);border-color:var(--bad)}
+.fb h2{font-size:1.1rem;margin-bottom:4px}
+.fb.ok h2{color:var(--ok)} .fb.no h2{color:var(--bad)}
+.fb p{margin:0}
+.nav{display:flex;gap:10px;justify-content:space-between}
+.nav .btn{flex:1}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}
+.dot{aspect-ratio:1;border-radius:8px;border:2px solid var(--line);background:var(--card);font-weight:800;font-size:.8rem;padding:0;min-height:30px}
+.dot.ok{background:var(--ok-bg);border-color:var(--ok)}
+.dot.bad{background:var(--bad-bg);border-color:var(--bad)}
+.dot.cur{outline:3px solid var(--accent);outline-offset:1px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.8rem;color:var(--muted);font-weight:700;margin-top:8px}
+
+/* result */
+.score{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding-block:24px}
+.score .big{font-family:var(--font-display);font-size:3.6rem;line-height:1;color:var(--accent)}
+.score .big small{font-size:1.4rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--bad);background:var(--bad-bg);border-radius:10px;padding:6px 12px;font-weight:800;min-width:46px}
+.chip.u{border-color:var(--line);background:var(--card)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row .btn{flex:1;min-width:150px}
+@media (max-width:420px){.grid{grid-template-columns:repeat(8,1fr)}.hero h1{font-size:1.6rem}.pkgs{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+
+<main class="wrap" id="app">
+
+  <section id="s-start" class="wrap" style="gap:14px">
+    <div class="card hero">
+      <h1>Latihan PSAS Bahasa Inggris Kelas 6</h1>
+      <p class="muted" style="margin:0">Pilih jawaban, lihat benar atau salahnya, lalu baca penjelasannya. Jawaban yang sudah dipilih tidak bisa diubah.</p>
+      <ul class="stats"><li>40 soal</li><li>Pilihan ganda a–d</li><li>Past, future, present</li></ul>
+    </div>
+    <div class="card" style="display:flex;flex-direction:column;gap:14px">
+      <div class="field">
+        <label for="nm">Nama (boleh dikosongkan)</label>
+        <input id="nm" type="text" autocomplete="off" maxlength="40" placeholder="Tulis namamu">
+      </div>
+      <button class="btn" id="pB" type="button">Mulai</button>
+      <ul class="rules">
+        <li>Soal 1–10 memakai teks dengan kata kerja dalam kurung.</li>
+        <li>Soal berikutnya berupa teks pendek, dialog, menyusun kalimat, dan melengkapi kalimat.</li>
+        <li>Kemajuanmu tersimpan di perangkat ini.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="s-quiz" class="wrap" style="gap:14px" hidden>
+    <div class="top"><span class="who" id="who"></span><button class="menu" id="toMenu" type="button">Menu</button></div>
+    <div>
+      <div class="meta"><span id="pos">Soal 1 dari 40</span><span id="sc">Benar 0</span></div>
+      <div class="bar" role="progressbar" aria-label="Kemajuan" aria-valuemin="0" aria-valuemax="40" id="bar"><i id="barI"></i></div>
+    </div>
+    <div class="card pass" id="pass" hidden></div>
+    <div class="card q">
+      <p class="stem" id="stem"></p>
+      <ul class="opts" id="opts"></ul>
+      <div class="fb" id="fb" hidden></div>
+      <div class="nav">
+        <button class="btn ghost" id="prev" type="button">Sebelumnya</button>
+        <button class="btn" id="next" type="button">Lanjut</button>
+      </div>
+    </div>
+    <div class="card">
+      <h2 style="font-size:1rem;margin-bottom:10px">Daftar soal</h2>
+      <div class="grid" id="grid"></div>
+      <div class="legend"><span>Hijau: benar</span><span>Merah: salah</span><span>Putih: belum dijawab</span></div>
+    </div>
+  </section>
+
+  <section id="s-end" class="wrap" style="gap:14px" hidden>
+    <div class="card score">
+      <p class="muted" style="margin:0" id="endWho"></p>
+      <div class="big"><span id="endN">0</span><small> / 40</small></div>
+      <h2 id="endMsg"></h2>
+      <p class="muted" style="margin:0" id="endPct"></p>
+    </div>
+    <div class="card" id="endBad" hidden>
+      <h2 style="font-size:1.05rem;margin-bottom:10px" id="endBadT"></h2>
+      <div class="chips" id="endChips"></div>
+    </div>
+    <div class="card" id="endNone" hidden>
+      <h2 style="font-size:1.05rem;margin-bottom:10px">Belum dijawab</h2>
+      <div class="chips" id="endNoneChips"></div>
+    </div>
+    <div class="row">
+      <button class="btn ghost" id="reviewAll" type="button">Lihat semua soal</button>
+      <button class="btn" id="again" type="button">Ulangi paket ini</button>
+    </div>
+    <button class="btn ghost" id="endMenu" type="button">Kembali ke menu</button>
+  </section>
+
+</main>
+
+<script>
+(function(){
+"use strict";
+
+/* ---------- passages ---------- */
+function blanks(s){return s.replace(/\[(\d+)\|([^\]]+)\]/g,function(_,n,v){return '<span class="blank" data-n="'+n+'">('+n+'. '+v+') ...</span>';});}
+var P={
+  c1:{inst:"For number 1 to 5: Change the verbs in parentheses into past form.",title:"Visiting Mother",
+      txt:blanks("Long ago, a ten-year-old girl named Emma [1|work] as a maid in a big house. She [2|live] in the house, so she could not go home very often. One day, the owner [3|allow] the children to visit their mothers. On the way home, Emma [4|pick] wild flowers along the path. She [5|give] the flowers to her mother.")},
+  c2:{inst:"For number 6 to 10: Change the verbs in parentheses into past form.",title:"How the Fidget Spinner Began",
+      txt:blanks("An American inventor, Catherine Hettinger, [6|create] the fidget spinner in the early 1990s. At that time, she [7|be] ill. However, she [8|not stop] looking after her eight-year-old daughter. Catherine [9|begin] to invent toys for her daughter. Then, the two of them [10|make] the fidget spinner together.")},
+  d1:{inst:"Text for questions number 11–12.",dlg:true,
+      txt:"<b>Rafi</b> : Our class will keep silkworms next week.\n<b>Nabil</b> : That sounds interesting! What will they eat?\n<b>Rafi</b> : They will eat only mulberry leaves. I will bring some from my garden.\n<b>Nabil</b> : Good. I will make a wooden box for them."},
+  t1:{inst:"Text for questions number 16–17.",
+      txt:"Assalamu’alaikum, my name is Salma. Next week, our school will join a clean environment week. It is like Keep Australia Beautiful Week in Australia. My friends and I will pick up rubbish in the school yard. We will not use plastic bags. We will bring a rubbish-free lunch and put all our rubbish in the bin."},
+  t2:{inst:"Text for questions number 18–20.",
+      txt:"Assalamu’alaikum, I am Rayyan. I am very excited about my family trip to Australia next December. My uncle lives there. It will be summer in Australia, so the weather will be hot and the sun will be very strong. We will visit a wildlife park and see koalas and kangaroos. I will eat sweet peaches because they ripen in summer. I will also wear a hat to protect my face from the sun."},
+  t3:{inst:"Text for questions number 21–22.",
+      txt:"Next week, my brother will start a new hobby. He will keep silkworms at home. My father will make a wooden box for them, and my mother will buy fresh mulberry leaves from the market every morning."},
+  d2:{inst:"Text for questions number 32–34.",dlg:true,
+      txt:"<b>Hamzah</b> : What are you doing, Zahra?\n<b>Zahra</b> : I am making a bird feeder. Our teacher asked us to help the birds in our town.\n<b>Hamzah</b> : That is a good idea! Where will you hang it?\n<b>Zahra</b> : I will hang it in the garden. Then I will plant some flowers near it."}
+};
+
+/* ---------- questions (urutan Paket A) ---------- */
+var AR="The correct answer for number ";
+function cz(n){return AR+n+" is ....";}
+var A=[
+ {p:"c1",s:cz(1),o:["works","worked","working","will work"],k:1,e:"Ceritanya terjadi \"long ago\" (dahulu), jadi memakai simple past. Work menjadi worked."},
+ {p:"c1",s:cz(2),o:["lived","lives","was lived","living"],k:0,e:"Kalimat berikutnya memakai \"could not\" (bentuk lampau), jadi live menjadi lived."},
+ {p:"c1",s:cz(3),o:["allows","will allow","allowed","was allowed"],k:2,e:"\"One day\" pada cerita lampau. Pelakunya the owner, jadi bentuknya aktif: allowed. Bukan was allowed (pasif)."},
+ {p:"c1",s:cz(4),o:["pick","picks","was picked","picked"],k:3,e:"Kata kerja beraturan ditambah -ed pada simple past: pick menjadi picked. Pelakunya Emma, jadi bukan pasif."},
+ {p:"c1",s:cz(5),o:["gave","given","gived","gives"],k:0,e:"Give adalah kata kerja tidak beraturan: give, gave, given. Simple past memakai gave."},
+ {p:"c2",s:cz(6),o:["creates","was created","creating","created"],k:3,e:"\"In the early 1990s\" adalah waktu lampau. Catherine sebagai pelaku, jadi bentuk aktif: created."},
+ {p:"c2",s:cz(7),o:["were","was","is","are"],k:1,e:"Subjek she (tunggal) pada waktu lampau memakai was."},
+ {p:"c2",s:cz(8),o:["do not stop","did not stopped","did not stop","does not stop"],k:2,e:"Negatif simple past: did not + kata kerja bentuk dasar. Setelah did not, kata kerja tidak berubah: did not stop."},
+ {p:"c2",s:cz(9),o:["began","begun","begins","beginned"],k:0,e:"Begin adalah kata kerja tidak beraturan: begin, began, begun. Simple past memakai began."},
+ {p:"c2",s:cz(10),o:["maked","makes","made","making"],k:2,e:"Make adalah kata kerja tidak beraturan: make, made, made. Simple past memakai made."},
+ {p:"d1",s:"What will Rafi bring from his garden?",o:["He will bring a wooden box.","He will bring some silkworms.","He will bring some fresh fruit.","He will bring some mulberry leaves."],k:3,e:"Rafi berkata \"I will bring some from my garden\". Kata some merujuk ke mulberry leaves. Kotak kayu akan dibuat Nabil."},
+ {p:"d1",s:"What will the silkworms eat?",o:["They will drink milk.","They will eat small insects.","They will eat only mulberry leaves.","They will eat food from the dustbin."],k:2,e:"Rafi berkata \"They will eat only mulberry leaves.\""},
+ {p:null,s:"silkworm - will - cocoon - the - a - spin\nThe correct arrangement is ....",o:["The silkworm will spin a cocoon","The silkworm spin will a cocoon","A cocoon will the silkworm spin","The silkworm will a cocoon spin"],k:0,e:"Pola simple future: subjek + will + kata kerja + objek. The silkworm (subjek) will spin (kata kerja) a cocoon (objek)."},
+ {p:null,s:"toys - Catherine - her - for - invented - daughter\nThe correct arrangement is ....",o:["Catherine invented her daughter for toys","Invented Catherine toys for her daughter","Catherine invented toys for her daughter","Catherine toys invented for her daughter"],k:2,e:"Urutan kalimat: subjek + kata kerja + objek + keterangan. Catherine invented toys for her daughter. Pilihan lain mengubah makna atau urutannya salah."},
+ {p:null,s:"we - the - will - rubbish - in - put - bin - the\nThe correct arrangement is ....",o:["We put will the rubbish in the bin","We will put the rubbish in the bin","We will put in the rubbish the bin","We will the rubbish put in the bin"],k:1,e:"Subjek We, lalu will, lalu kata kerja put, lalu objek the rubbish, lalu keterangan tempat in the bin."},
+ {p:"t1",s:"What will Salma and her friends do in the school yard?",o:["plant flowers","feed the birds","play football","pick up rubbish"],k:3,e:"Teks menyebut \"My friends and I will pick up rubbish in the school yard.\""},
+ {p:"t1",s:"What will Salma and her friends not use?",o:["plastic bags","the bin","paper cups","school bags"],k:0,e:"Teks menyebut \"We will not use plastic bags.\""},
+ {p:"t2",s:"Where will Rayyan go next December?",o:["Africa","Asia","Australia","Britain"],k:2,e:"Kalimat kedua: \"my family trip to Australia next December\"."},
+ {p:"t2",s:"What will the weather be like there?",o:["cold","hot","snowy","windy"],k:1,e:"Teks menyebut \"the weather will be hot\" karena Desember adalah musim panas di Australia."},
+ {p:"t2",s:"What fruit will Rayyan eat there?",o:["apples","pears","avocados","peaches"],k:3,e:"Teks menyebut \"I will eat sweet peaches because they ripen in summer.\""},
+ {p:"t3",s:"What will he keep at home?",o:["hedgehogs","pigeons","silkworms","foxes"],k:2,e:"Teks menyebut \"He will keep silkworms at home.\""},
+ {p:"t3",s:"Who will make a wooden box?",o:["his mother","his father","his sister","his uncle"],k:1,e:"Teks menyebut \"My father will make a wooden box for them\". Ibunya yang akan membeli daun murbei."},
+ {p:null,s:"There is a plastic bag on the ground. I think I ... it up and put it in the bin.",o:["will cook","will paint","will picked","will pick"],k:3,e:"Keputusan yang diambil saat berbicara memakai will + kata kerja bentuk dasar. Maknanya juga cocok: pick up (memungut). Setelah will, kata kerja tidak diberi -ed."},
+ {p:null,s:"It is raining and windy outside. I ... an umbrella.",o:["will rain","will bring","will brought","will be windy"],k:1,e:"Karena hujan dan berangin, rencana yang masuk akal adalah will bring an umbrella. Setelah will, kata kerja bentuk dasar."},
+ {p:null,s:"Daffa : ... will you feed the silkworms?\nHaidar : I will feed them mulberry leaves.",o:["When","What","Who","Where"],k:1,e:"Jawabannya berupa benda (mulberry leaves), jadi kata tanya yang tepat adalah What."},
+ {p:null,s:"Alvaro : ... will the silkworm eggs hatch?\nBayu : They will hatch in about fourteen days.",o:["When","What","Who","Where"],k:0,e:"Jawabannya berupa waktu (in about fourteen days), jadi kata tanya yang tepat adalah When."},
+ {p:null,s:"Gibran : ... will Raka keep the silkworms?\nDimas : He will keep them in a cool and shady room.",o:["When","What","Who","Where"],k:3,e:"Jawabannya berupa tempat (in a cool and shady room), jadi kata tanya yang tepat adalah Where."},
+ {p:null,s:"Naufal : ... will take out the rubbish after lunch?\nFarel : Rafi will take it out.",o:["When","What","Who","Where"],k:2,e:"Jawabannya berupa nama orang (Rafi), jadi kata tanya yang tepat adalah Who."},
+ {p:null,s:"My mother ... mulberry leaves for the silkworms tomorrow morning.",o:["bought","buys","will buy","will be bought"],k:2,e:"Kata \"tomorrow morning\" menunjukkan waktu yang akan datang. Ibu sebagai pelaku, jadi bentuk aktif: will buy."},
+ {p:null,s:"We ... rubbish in the school yard tomorrow morning.",o:["will sleep","will pick up","will run","will study"],k:1,e:"Yang cocok dengan rubbish (sampah) adalah will pick up (memungut)."},
+ {p:null,s:"It will be very sunny tomorrow, so we ... hats.",o:["will eat","will read","will drive","will wear"],k:3,e:"Topi dikenakan untuk melindungi dari matahari, jadi will wear."},
+ {p:"d2",s:"What is Zahra making?",o:["a bird feeder","a nest","a fence","a cake"],k:0,e:"Zahra berkata \"I am making a bird feeder.\""},
+ {p:"d2",s:"Where will Zahra hang it?",o:["in the kitchen","at the market","in the library","in the garden"],k:3,e:"Zahra berkata \"I will hang it in the garden.\""},
+ {p:"d2",s:"Who asked Zahra to help the birds?",o:["Hamzah","her teacher","her mother","her uncle"],k:1,e:"Zahra berkata \"Our teacher asked us to help the birds in our town.\" Jadi yang meminta adalah gurunya."},
+ {p:null,s:"I clean the rooms in a big house for a family. I live in the same house where I work. I am a ....",o:["nurse","barber","maid","dentist"],k:2,e:"Orang yang membersihkan ruangan di rumah besar dan tinggal di tempat ia bekerja adalah maid (pembantu rumah tangga)."},
+ {p:null,s:"I take care of horses in the stables. I give them food and water. I am a ....",o:["carpenter","dentist","barber","stable boy"],k:3,e:"Orang yang merawat kuda di kandang adalah stable boy."},
+ {p:null,s:"I invent new things, like toys, that nobody made before. I am an ....",o:["artist","inventor","actor","astronaut"],k:1,e:"Orang yang menciptakan hal baru (invent) disebut inventor. Memakai an karena kata berikutnya diawali bunyi vokal."},
+ {p:null,s:"Mr. Budi is a worker in a silk factory. He ... silk thread every day.",o:["make","will made","makes","made"],k:2,e:"\"Every day\" menunjukkan kebiasaan, jadi simple present. Subjek he (tunggal), kata kerja ditambah -s: makes."},
+ {p:null,s:"Mr. Dani is a gardener. He ... flowers in the park.",o:["planted","will planted","plant","plants"],k:3,e:"Pekerjaan tetap seorang tukang kebun memakai simple present. Subjek he (tunggal), kata kerja ditambah -s: plants."},
+ {p:null,s:"Mrs. Rina is a street cleaner. She ... rubbish from the street every morning.",o:["collects","collect","collected","will collected"],k:0,e:"\"Every morning\" menunjukkan kebiasaan, jadi simple present. Subjek she (tunggal), kata kerja ditambah -s: collects."}
+];
+/* urutan Paket B: nomor soal Paket A untuk tiap nomor Paket B */
+var BMAP=[1,2,3,4,5,6,7,8,9,10,12,11,15,13,14,17,16,20,18,19,22,21,24,23,27,28,25,26,31,29,30,34,32,33,37,35,36,40,38,39];
+
+/* ---------- state ---------- */
+var $=function(id){return document.getElementById(id);};
+var N=40, LET=["a","b","c","d"];
+var pkg=null, list=[], ans=[], cur=0, name="";
+
+function store(k,v){try{if(v===undefined){var r=localStorage.getItem(k);return r?JSON.parse(r):null;}localStorage.setItem(k,JSON.stringify(v));}catch(e){return null;}}
+function build(pk){return pk==="A"?A.slice():BMAP.map(function(i){return A[i-1];});}
+function save(){store("psas6-"+pkg,{name:name,ans:ans,cur:cur});}
+function done(pk){var s=store("psas6-"+pk);if(!s||!s.ans)return 0;return s.ans.filter(function(x){return x!==null&&x!==undefined;}).length;}
+
+function show(id){["s-start","s-quiz","s-end"].forEach(function(s){$(s).hidden=(s!==id);});window.scrollTo(0,0);}
+
+function menu(){
+  var d=done("B");$("pB").textContent=d>0?("Lanjutkan ("+d+"/"+N+" terjawab)"):"Mulai";
+  var sv=store("psas6-name");if(sv&&!$("nm").value)$("nm").value=sv;
+  show("s-start");
+}
+
+function begin(pk,fresh){
+  name=$("nm").value.trim();store("psas6-name",name);
+  pkg=pk;list=build(pk);
+  var s=fresh?null:store("psas6-"+pk);
+  ans=(s&&s.ans&&s.ans.length===N)?s.ans:new Array(N).fill(null);
+  cur=(s&&typeof s.cur==="number")?s.cur:0;
+  if(!fresh&&s&&s.name&&!name)name=s.name;
+  save();show("s-quiz");render();
+}
+
+function score(){var c=0;ans.forEach(function(a,i){if(a===list[i].k)c++;});return c;}
+
+function render(){
+  var q=list[cur],a=ans[cur];
+  $("who").textContent=name||"Latihan PSAS";
+  $("pos").textContent="Soal "+(cur+1)+" dari "+N;
+  $("sc").textContent="Benar "+score();
+  var answered=ans.filter(function(x){return x!==null;}).length;
+  $("barI").style.width=(answered/N*100)+"%";$("bar").setAttribute("aria-valuenow",answered);
+
+  var pc=$("pass");
+  if(q.p){
+    var p=P[q.p];
+    pc.innerHTML='<p class="inst"></p>'+(p.title?'<p class="ttl"></p>':'')+'<p class="txt'+(p.dlg?' dlg':'')+'"></p>';
+    pc.querySelector(".inst").textContent=p.inst;
+    if(p.title)pc.querySelector(".ttl").textContent=p.title;
+    pc.querySelector(".txt").innerHTML=p.txt;
+    // nomor blank = nomor soal (soal 1-10 tidak diacak)
+    pc.querySelectorAll(".blank").forEach(function(b){b.classList.toggle("on",+b.dataset.n===cur+1);});
+    pc.hidden=false;
+  }else pc.hidden=true;
+
+  $("stem").textContent=(cur+1)+". "+q.s;
+  var ul=$("opts");ul.innerHTML="";
+  q.o.forEach(function(t,i){
+    var li=document.createElement("li"),b=document.createElement("button");
+    b.type="button";b.className="opt";
+    b.innerHTML='<span class="l"></span><span class="t"></span><span class="m"></span>';
+    b.querySelector(".l").textContent=LET[i];b.querySelector(".t").textContent=t;
+    if(a!==null){
+      b.disabled=true;
+      if(i===q.k){b.classList.add("right");b.querySelector(".m").textContent="✓";}
+      else if(i===a){b.classList.add("wrong");b.querySelector(".m").textContent="✗";}
+    }else b.addEventListener("click",function(){choose(i);});
+    li.appendChild(b);ul.appendChild(li);
+  });
+  var fb=$("fb");
+  if(a!==null){
+    var ok=a===q.k;
+    fb.className="fb "+(ok?"ok":"no");
+    fb.innerHTML='<h2></h2><p></p>';
+    fb.querySelector("h2").textContent=ok?"Benar!":"Belum tepat. Jawaban yang benar: "+LET[q.k]+". "+q.o[q.k];
+    fb.querySelector("p").textContent=q.e;fb.hidden=false;
+  }else fb.hidden=true;
+
+  $("prev").disabled=cur===0;
+  var last=cur===N-1;
+  $("next").textContent=last?"Lihat skor":"Lanjut";
+  $("next").disabled=false;
+
+  var g=$("grid");g.innerHTML="";
+  list.forEach(function(qq,i){
+    var d=document.createElement("button");d.type="button";d.className="dot";d.textContent=i+1;
+    d.setAttribute("aria-label","Soal "+(i+1));
+    if(ans[i]!==null)d.classList.add(ans[i]===qq.k?"ok":"bad");
+    if(i===cur){d.classList.add("cur");d.setAttribute("aria-current","true");}
+    d.addEventListener("click",function(){cur=i;save();render();});
+    g.appendChild(d);
+  });
+}
+
+function choose(i){if(ans[cur]!==null)return;ans[cur]=i;save();render();}
+function next(){if(cur===N-1){finish();return;}cur++;save();render();window.scrollTo(0,0);}
+function prev(){if(cur>0){cur--;save();render();window.scrollTo(0,0);}}
+
+function chipsInto(el,idx,cls){
+  el.innerHTML="";
+  idx.forEach(function(i){var c=document.createElement("button");c.type="button";c.className="chip "+cls;c.textContent=i+1;c.setAttribute("aria-label","Soal "+(i+1));
+    c.addEventListener("click",function(){cur=i;show("s-quiz");render();});el.appendChild(c);});
+}
+function finish(){
+  var sc=score(),bad=[],un=[];
+  ans.forEach(function(a,i){if(a===null)un.push(i);else if(a!==list[i].k)bad.push(i);});
+  $("endN").textContent=sc;
+  $("endWho").textContent=name||"Latihan PSAS Bahasa Inggris Kelas 6";
+  var pct=Math.round(sc/N*100);
+  $("endPct").textContent="Nilai "+pct+" dari 100"+(un.length?" · "+un.length+" soal belum dijawab":"");
+  $("endMsg").textContent=pct>=90?"Luar biasa!":pct>=75?"Bagus sekali!":pct>=60?"Sudah baik, tinggal diasah.":"Ayo belajar lagi, pasti bisa.";
+  $("endBad").hidden=bad.length===0;
+  if(bad.length){$("endBadT").textContent="Soal yang salah ("+bad.length+"). Ketuk nomor untuk membaca penjelasan.";chipsInto($("endChips"),bad,"");}
+  $("endNone").hidden=un.length===0;
+  if(un.length)chipsInto($("endNoneChips"),un,"u");
+  show("s-end");
+}
+
+$("pB").addEventListener("click",function(){begin("B",false);});
+$("next").addEventListener("click",next);
+$("prev").addEventListener("click",prev);
+$("toMenu").addEventListener("click",function(){save();menu();});
+$("endMenu").addEventListener("click",menu);
+$("reviewAll").addEventListener("click",function(){cur=0;show("s-quiz");render();});
+$("again").addEventListener("click",function(){begin(pkg,true);});
+document.addEventListener("keydown",function(e){
+  if($("s-quiz").hidden||e.target.tagName==="INPUT"||e.ctrlKey||e.metaKey||e.altKey)return;
+  var k=e.key.toLowerCase(),i=LET.indexOf(k);
+  if(i>-1)choose(i);
+  else if(e.key==="ArrowRight")next();
+  else if(e.key==="ArrowLeft")prev();
+});
+menu();
+})();
+</script>
+
+</body></html>
